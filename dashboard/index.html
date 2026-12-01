@@ -1,0 +1,30 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>CekAman — Dashboard Traction</title>
+<style>
+  body { font-family: system-ui, sans-serif; margin: 2rem auto; max-width: 720px; padding: 0 1rem; }
+  .grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(150px, 1fr)); gap: 1rem; }
+  .card { border: 1px solid #ddd; border-radius: 12px; padding: 1rem; }
+  .num { font-size: 2rem; font-weight: 700; }
+  .lbl { color: #555; font-size: .85rem; }
+</style>
+</head>
+<body>
+<h1>CekAman — bukti traction publik</h1>
+<p>Dashboard ini adalah bukti adopsi untuk Terminal 3 Build+Scale Agent Micro Grant
+(traction 80%): total cek, unique DID, dan kredit T3 terpakai. Tanpa data pribadi siapa pun.</p>
+<div class="grid">
+  <div class="card"><div class="num" id="checks">–</div><div class="lbl">Total cek</div></div>
+  <div class="card"><div class="num" id="dids">–</div><div class="lbl">Unique DID</div></div>
+  <div class="card"><div class="num" id="credits">–</div><div class="lbl">Kredit T3 terpakai</div></div>
+  <div class="card"><div class="num" id="sellers">–</div><div class="lbl">Penjual tersegel</div></div>
+</div>
+<p><small>Data live menyusul saat bot terhubung ke Terminal 3 (M3). Angka tidak diisi sebelum nyata.</small></p>
+<script>
+  // M3: fetch /api/stats from the bot service and fill the cards + daily chart.
+</script>
+</body>
+</html>

@@ -1,0 +1,7 @@
+node_modules/
+web/vault.json
+web/.enclave-key
+web/server.log
+web/server.pid
+tee-contract/target/
+*.env

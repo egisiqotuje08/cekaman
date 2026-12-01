@@ -1,0 +1,11 @@
+[package]
+name = "cekaman-vault"
+version = "0.1.0"
+edition = "2021"
+
+[lib]
+crate-type = ["cdylib", "rlib"]
+
+# TEE contract: build with `cargo build --target wasm32-wasip2 --release`,
+# then register via TenantClient.contracts.register() (see proposal §2.5, M2).
+# Logic lives in src/logic.rs and is unit-tested with plain `cargo test`.
