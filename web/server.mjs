@@ -50,7 +50,7 @@ button{background:#f5c542;color:#0a1628;font-weight:700;cursor:pointer}pre{white
 <button onclick="otp()">Minta kode OTP</button><input id="kode" placeholder="Kode OTP">
 <button onclick="daftar()">Segel data saya</button><pre id="out1"></pre></div>
 <div class="card"><h2>Pembeli: cek penjual</h2>
-<input id="code" placeholder="seller-code (CK-…)"><input id="kotaklaim" placeholder="Kota yang diakui penjual (opsional)">
+<p>Coba langsung — penjual demo: <b>CK-43E79F49</b> (kota: Surabaya)</p><input id="code" placeholder="seller-code (CK-…)"><input id="kotaklaim" placeholder="Kota yang diakui penjual (opsional)">
 <button onclick="cek()">Cek sekarang</button><pre id="out2"></pre></div>
 <div class="card"><h2>Penjual: hapus data</h2>
 <input id="code2" placeholder="seller-code"><input id="pin" placeholder="PIN 6 digit">
